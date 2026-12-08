@@ -1,0 +1,10 @@
+python/
+│
+├── README.md
+├── Day-01-Python-Basics.ipynb
+├── Day-02-Python-Data-Types.ipynb
+├── Day-03-Sequence-Data-Types.ipynb
+├── Day-04-Conditional-Statements.ipynb
+├── Day-05-Loops.ipynb
+├── Day-06-Functions.ipynb
+└── Day-07-Dictionaries-and-Sets.ipynb
